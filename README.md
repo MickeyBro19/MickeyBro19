@@ -1,16 +1,14 @@
-<div align="center">
+ <div align="center">
 
 # 👋 Hey, I'm Mickey
 
-### Java Backend Developer • Spring Boot • PostgreSQL
+### Java Backend Developer | Spring Boot | PostgreSQL
 
-**I build backend systems, break them, understand why they broke, and build them better.**
+**Building backend applications, strengthening engineering fundamentals, and learning by implementing real-world problems.**
 
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/bhaskar-paul-100ba238)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:bhaskarp986@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/MickeyBro19)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhaskar-paul-100ba238)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhaskarp986@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MickeyBro19)
 
 </div>
 
@@ -20,209 +18,233 @@
 
 Hey, I'm **Bhaskar Paul — aka Mickey**.
 
-I'm a developer currently focused on **Java backend engineering** and building production-style applications with Spring Boot.
+I'm a Java developer focused on backend engineering and building applications using Java, Spring Boot, Spring MVC, PostgreSQL, and related technologies.
 
-Instead of collecting tutorials, I'm trying to build systems that force me to understand what is actually happening under the hood.
+I enjoy understanding how applications work internally — from HTTP request handling and database interactions to business logic, authentication, and application architecture.
 
-**Currently focused on:**
+**Areas I'm working on:**
 
-* ☕ Java & Spring Boot
-* 🗄️ PostgreSQL & database design
-* 🔐 Spring Security & JWT authentication
-* 🌐 REST API design
-* 🧪 Unit & integration testing
-* 🏗️ Clean architecture & maintainable backend code
-* ⚙️ System design and distributed systems
+- Java and Object-Oriented Programming
+- Spring Boot and Spring MVC
+- REST API development
+- PostgreSQL, SQL and database design
+- Spring Data JPA and Hibernate
+- Spring Security and JWT
+- Unit and integration testing
+- Docker and application containerization
+- Data Structures and Algorithms
+- Backend architecture and system design
 
-> **My current objective:** become the kind of backend developer who can start with a blank project and design the system instead of simply following one.
+My objective is to become a backend engineer capable of designing, developing, testing, and maintaining reliable software systems.
 
 ---
 
-## 🚧 What I'm Building
+## 🚀 Recent Projects
 
-### 🎬 CineBook
+These are my latest repositories, covering different aspects of Java and backend development.
 
-> **A production-style movie ticket booking backend built with Spring Boot.**
+### 🏨 Hotel Management Application
 
-This is currently my main project and my playground for learning how real backend systems are designed.
+[**GitHub Repository →**](https://github.com/MickeyBro19/HotelManagementApplication)
 
-**What's inside:**
-
-* 🔐 JWT authentication + refresh tokens
-* 🍪 Secure HTTP-only cookie handling
-* 👤 User authentication & authorization
-* 🎥 Movie, screen and show management
-* 💺 Seat management
-* 🎟️ Booking workflows
-* 💰 Booking amount calculation
-* 🔄 Transactional operations
-* 🔎 Search, filtering, pagination & sorting
-* ⚠️ Global exception handling
-* ✅ Validation & business-rule enforcement
-* 🧪 Unit testing with JUnit & Mockito
-* 🗃️ PostgreSQL + JPA/Hibernate
-
-**Stack**
-
-`Java` `Spring Boot` `Spring Security` `PostgreSQL` `JPA` `Hibernate` `JWT` `JUnit` `Mockito`
-
-<br>
-
-### ✈️ Airline Reservation System
-
-A Spring Boot backend built around airport and flight management.
+A RESTful hotel management API built using Java 25 and Spring Boot.
 
 **Highlights:**
+- Hotel creation, retrieval, search and updates
+- REST API development
+- Spring Data JPA integration
+- PostgreSQL persistence
+- Layered application architecture
 
-* RESTful API design
-* Layered architecture
-* PostgreSQL persistence
-* Flight search
-* Input validation
-* Business-rule enforcement
-* Custom repository queries
-* Pagination
+`Java 25` `Spring Boot` `Spring Data JPA` `Hibernate` `PostgreSQL`
 
-`Java` `Spring Boot` `PostgreSQL` `JPA`
+### 📝 TODO Application
 
-<br>
+[**GitHub Repository →**](https://github.com/MickeyBro19/TODOApplication)
 
-### 🔐 FoodFlow
+A task management web application built with Spring Boot and Thymeleaf.
 
-A Spring Boot project focused heavily on authentication and API security.
+**Highlights:**
+- Create, update and delete tasks
+- Mark tasks as completed
+- Server-side rendering using Thymeleaf
+- PostgreSQL database persistence
+- MVC architecture
 
-**Explored:**
+`Java 25` `Spring Boot` `Spring MVC` `Thymeleaf` `PostgreSQL`
 
-* JWT authentication
-* Refresh tokens
-* Spring Security
-* Custom `UserDetails`
-* Authentication filters
-* Role-based authorization
-* Secure API endpoints
+### ✈️ Flight Booking Application
 
-`Java` `Spring Boot` `Spring Security` `JWT` `PostgreSQL`
+[**GitHub Repository →**](https://github.com/MickeyBro19/FlightBookingApplication)
 
-<br>
+A flight search and booking application demonstrating Spring MVC and server-side web development.
 
-### 🗄️ JDBC CRUD System
+**Highlights:**
+- Flight search functionality
+- Spring MVC request handling
+- JSP-based view rendering
+- Dependency Injection
+- Layered application architecture
 
-A lower-level Java backend project built to understand what happens underneath ORM abstractions.
+`Java` `Spring Boot` `Spring MVC` `JSP`
 
-**Implemented:**
+### 🔐 User Registration Application
 
-* JDBC CRUD operations
-* PostgreSQL
-* Connection pooling
-* DAO / Service / Controller architecture
-* Exception handling
-* Logging
+[**GitHub Repository →**](https://github.com/MickeyBro19/UserRegistrationApplication)
 
-`Java` `JDBC` `PostgreSQL` `HikariCP`
+A user registration application built using Spring Boot, Thymeleaf, and PostgreSQL.
+
+**Highlights:**
+- User registration workflow
+- Server-side form validation
+- Thymeleaf templates
+- Spring Data JPA integration
+- PostgreSQL persistence
+
+`Java 25` `Spring Boot` `Thymeleaf` `Spring Data JPA` `PostgreSQL`
+
+### 🧠 Data Structures and Algorithms
+
+[**GitHub Repository →**](https://github.com/MickeyBro19/DSA)
+
+My Java-based LeetCode problem-solving repository.
+
+**Topics:**
+- Arrays and Strings
+- Two Pointers
+- Sliding Window
+- Sorting
+- Hash Maps and Hash Sets
+- String manipulation
+- Algorithmic problem solving
+
+`Java` `DSA` `LeetCode`
 
 ---
 
-## 🧰 My Current Toolkit
+## 🏗️ Backend Engineering Projects
 
-<div align="center">
+Apart from my recent repositories, I'm also working on projects that explore more advanced backend concepts.
 
-### Backend
+### 🎬 CineBook V2
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge\&logo=springsecurity\&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge\&logo=hibernate\&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)
+[**GitHub Repository →**](https://github.com/MickeyBro19/CinebookV2)
+
+A movie ticket booking backend focused on transactional operations, authentication, and database consistency.
+
+**Implemented concepts:**
+- JWT authentication and authorization
+- Refresh token rotation and logout
+- Secure booking ownership
+- Movie, theatre, screen and show management
+- Seat inventory management
+- Transactional booking workflows
+- Booking validation and business rules
+- Flyway database migrations
+- JUnit and Mockito testing
+
+`Java` `Spring Boot` `Spring Security` `PostgreSQL` `JPA` `JWT` `Flyway`
+
+### 🐳 TaskDock
+
+[**GitHub Repository →**](https://github.com/MickeyBro19/TaskDock)
+
+A small backend application developed to understand Docker and containerized application environments.
+
+**Explored concepts:**
+- Spring Boot application containerization
+- Dockerfile and Docker Compose
+- PostgreSQL running in a container
+- Container networking
+- Environment variable configuration
+- Named volumes
+- Multiple application services
+
+`Java` `Spring Boot` `Docker` `Docker Compose` `PostgreSQL`
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+### Backend Development
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
 
 ### Database
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-4479A1?style=flat-square)
 
-### Tools
+### Testing
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square)
 
-</div>
+### Tools and Technologies
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 🌱 The Road Ahead
+## 🎯 Currently Focusing On
 
-I'm currently moving deeper into backend engineering.
+| Area | Learning Focus |
+|---|---|
+| Java | OOP, Collections, Streams, Exception Handling |
+| Spring Boot | REST APIs, MVC, Dependency Injection |
+| Spring Security | Authentication, Authorization, JWT |
+| Database | PostgreSQL, SQL, Transactions, JPA |
+| Testing | JUnit, Mockito, Integration Testing |
+| Docker | Containers, Images, Compose, Networking |
+| DSA | Algorithm patterns and problem solving |
+| System Design | Architecture, scalability, design principles |
+
+---
+
+## 🧠 My Development Philosophy
+
+I believe understanding fundamentals is more important than simply learning frameworks.
+
+My development workflow:
 
 ```text
-                    BACKEND ENGINEERING
-                           │
-             ┌─────────────┴─────────────┐
-             │                           │
-         APPLICATION                 DATABASE
-             │                           │
-       Spring Boot                  PostgreSQL
-       Spring Security              JPA / Hibernate
-       REST APIs                    Transactions
-             │                           │
-             └─────────────┬─────────────┘
-                           │
-                    SYSTEM DESIGN
-                           │
-             ┌─────────────┼─────────────┐
-             │             │             │
-        Microservices     Kafka        CI/CD
+IDENTIFY THE PROBLEM
+        ↓
+UNDERSTAND REQUIREMENTS
+        ↓
+DESIGN THE SOLUTION
+        ↓
+IMPLEMENT THE CODE
+        ↓
+TEST AND DEBUG
+        ↓
+REFACTOR AND IMPROVE
+        ↓
+COMMIT
 ```
 
-### Currently exploring
+**Learn → Build → Break → Debug → Understand → Improve**
 
-* 🧩 Microservices architecture
-* 📨 Kafka & event-driven systems
-* 🏛️ System design
-* 🚀 CI/CD with GitHub Actions
-* 🐳 Docker
-* 📈 Scalability & performance
-* 🧪 Better testing strategies
-
----
-
-## 🧠 How I Learn
-
-I used to spend too much time consuming tutorials.
-
-I'm changing that.
-
-### My current rule:
-
-> **20% learning → 80% building**
-
-For every concept I learn, I try to build something with it.
-
-**Learn → Build → Break → Debug → Understand → Repeat**
-
-That's also why most of the projects here aren't simple “Hello World” applications.
-
----
-
-## ⚡ Things I Care About
-
-```text
-┌────────────────────────────────────────────────────┐
-│                                                    │
-│   🏗️  Clean Architecture                           │
-│   🔐  Secure APIs                                  │
-│   🗄️  Good Database Design                         │
-│   🧪  Testable Code                                │
-│   ⚙️  Maintainable Systems                         │
-│   📈  Scalability                                  │
-│   🧠  Understanding the "WHY"                     │
-│                                                    │
-└────────────────────────────────────────────────────┘
-```
-
-I don't want to just know **how to write Spring Boot code**.
-
-I want to understand **how backend systems actually work.**
+I prefer project-based learning because building applications exposes the practical challenges that theoretical learning often misses.
 
 ---
 
@@ -246,20 +268,16 @@ I want to understand **how backend systems actually work.**
 
 ## 🤝 Let's Connect
 
-<div align="center">
+Interested in Java, backend engineering, Spring Boot, databases, and software architecture.
 
-If you're interested in **backend engineering, Java, Spring Boot, system design or building things from scratch**, feel free to connect.
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/bhaskar-paul-100ba238)
-
-</div>
-
-<br>
+Feel free to connect.
 
 <div align="center">
 
-### `Build → Break → Learn → Repeat.`
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhaskar-paul-100ba238)
+
+<br>
+
+### `Build → Understand → Improve → Repeat.`
 
 </div>

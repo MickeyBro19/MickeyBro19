@@ -20,7 +20,7 @@ Hey, I'm **Bhaskar Paul — aka Mickey**.
 
 I'm a Java developer focused on backend engineering and building applications using Java, Spring Boot, Spring MVC, PostgreSQL, and related technologies.
 
-I enjoy understanding how applications work internally — from HTTP request handling and database interactions to business logic, authentication, and application architecture.
+I enjoy understanding how applications work internally — from HTTP request handling and database interactions to business logic, authentication, service communication, and application architecture.
 
 **Areas I'm working on:**
 
@@ -30,6 +30,7 @@ I enjoy understanding how applications work internally — from HTTP request han
 - PostgreSQL, SQL and database design
 - Spring Data JPA and Hibernate
 - Spring Security and JWT
+- Microservices and inter-service communication
 - Unit and integration testing
 - Docker and application containerization
 - Data Structures and Algorithms
@@ -41,26 +42,29 @@ My objective is to become a backend engineer capable of designing, developing, t
 
 ## 🚀 Recent Projects
 
-These are my latest repositories, covering different aspects of Java and backend development.
+These are my recent repositories, covering different aspects of Java and backend development.
 
-### 🏨 Hotel Management Application
+### 🏨 Hotel Management Microservices
 
-[**GitHub Repository →**](https://github.com/MickeyBro19/HotelManagementApplication)
+**[GitHub Repository →](https://github.com/MickeyBro19/HotelManagementMicroservices)**
 
-A RESTful hotel management API built using Java 25 and Spring Boot.
+A Java Spring Boot microservices project that separates hotel management and rating functionality into two independent services.
 
 **Highlights:**
-- Hotel creation, retrieval, search and updates
-- REST API development
-- Spring Data JPA integration
-- PostgreSQL persistence
-- Layered application architecture
+- Separate Hotel Management and Rating services
+- Independent service responsibilities and data ownership
+- Hotel CRUD operations and search functionality
+- Independent rating creation and retrieval
+- REST-based inter-service communication using RestTemplate
+- Aggregating hotel and rating data into a single API response
+- PostgreSQL persistence using Spring Data JPA
+- DTO-based request and response handling
 
-`Java 25` `Spring Boot` `Spring Data JPA` `Hibernate` `PostgreSQL`
+`Java 25` `Spring Boot` `Spring MVC` `Spring Data JPA` `PostgreSQL` `RestTemplate` `REST APIs`
 
 ### 📝 TODO Application
 
-[**GitHub Repository →**](https://github.com/MickeyBro19/TODOApplication)
+**[GitHub Repository →](https://github.com/MickeyBro19/TODOApplication)**
 
 A task management web application built with Spring Boot and Thymeleaf.
 
@@ -75,7 +79,7 @@ A task management web application built with Spring Boot and Thymeleaf.
 
 ### ✈️ Flight Booking Application
 
-[**GitHub Repository →**](https://github.com/MickeyBro19/FlightBookingApplication)
+**[GitHub Repository →](https://github.com/MickeyBro19/FlightBookingApplication)**
 
 A flight search and booking application demonstrating Spring MVC and server-side web development.
 
@@ -90,7 +94,7 @@ A flight search and booking application demonstrating Spring MVC and server-side
 
 ### 🔐 User Registration Application
 
-[**GitHub Repository →**](https://github.com/MickeyBro19/UserRegistrationApplication)
+**[GitHub Repository →](https://github.com/MickeyBro19/UserRegistrationApplication)**
 
 A user registration application built using Spring Boot, Thymeleaf, and PostgreSQL.
 
@@ -105,7 +109,7 @@ A user registration application built using Spring Boot, Thymeleaf, and PostgreS
 
 ### 🧠 Data Structures and Algorithms
 
-[**GitHub Repository →**](https://github.com/MickeyBro19/DSA)
+**[GitHub Repository →](https://github.com/MickeyBro19/DSA)**
 
 My Java-based LeetCode problem-solving repository.
 
@@ -124,11 +128,11 @@ My Java-based LeetCode problem-solving repository.
 
 ## 🏗️ Backend Engineering Projects
 
-Apart from my recent repositories, I'm also working on projects that explore more advanced backend concepts.
+Apart from my recent repositories, I'm also working on projects that explore deeper backend engineering concepts.
 
 ### 🎬 CineBook V2
 
-[**GitHub Repository →**](https://github.com/MickeyBro19/CinebookV2)
+**[GitHub Repository →](https://github.com/MickeyBro19/CinebookV2)**
 
 A movie ticket booking backend focused on transactional operations, authentication, and database consistency.
 
@@ -147,7 +151,7 @@ A movie ticket booking backend focused on transactional operations, authenticati
 
 ### 🐳 TaskDock
 
-[**GitHub Repository →**](https://github.com/MickeyBro19/TaskDock)
+**[GitHub Repository →](https://github.com/MickeyBro19/TaskDock)**
 
 A small backend application developed to understand Docker and containerized application environments.
 
@@ -181,6 +185,7 @@ A small backend application developed to understand Docker and containerized app
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=flat-square)
 
 ### Database
 
@@ -213,6 +218,7 @@ A small backend application developed to understand Docker and containerized app
 | Spring Boot | REST APIs, MVC, Dependency Injection |
 | Spring Security | Authentication, Authorization, JWT |
 | Database | PostgreSQL, SQL, Transactions, JPA |
+| Microservices | Service communication, service boundaries, data ownership |
 | Testing | JUnit, Mockito, Integration Testing |
 | Docker | Containers, Images, Compose, Networking |
 | DSA | Algorithm patterns and problem solving |
@@ -268,7 +274,7 @@ I prefer project-based learning because building applications exposes the practi
 
 ## 🤝 Let's Connect
 
-Interested in Java, backend engineering, Spring Boot, databases, and software architecture.
+Interested in Java, backend engineering, Spring Boot, databases, microservices, and software architecture.
 
 Feel free to connect.
 
